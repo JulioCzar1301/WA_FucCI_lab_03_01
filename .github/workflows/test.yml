@@ -1,6 +1,6 @@
 name: Test pipe
 on: push
-job:
+jobs:
   build:
     runs-on: ubuntu-latest
     strategy:
